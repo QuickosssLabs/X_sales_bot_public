@@ -1,0 +1,18 @@
+{
+  "name": "nopunks-sales-bot",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "test:image": "node test-image-conversion.js"
+  },
+  "dependencies": {
+    "@octokit/rest": "^22.0.0",
+    "@resvg/resvg-js": "^2.0.0",
+    "axios": "^1.7.2",
+    "dotenv": "^16.3.1",
+    "sharp": "^0.33.0",
+    "twitter-api-v2": "^1.15.0"
+  }
+}

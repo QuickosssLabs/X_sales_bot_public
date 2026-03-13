@@ -1,0 +1,21 @@
+# Environment and secrets (never commit)
+.env
+.env.local
+.env.*.local
+
+# Persisted state (per-instance, contains tweeted transaction IDs)
+tweeted_sales_*.json
+
+# Dependencies
+node_modules/
+
+# Logs and OS
+*.log
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
